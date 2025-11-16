@@ -1,16 +1,16 @@
-## Hi there 👋
+👋 Hi, I’m @trinoplenmbalengan
 
-<!--
-**TRINOPLENMBALENGAN/trinoplenmbalengan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I'm a Software Engineer from Indonesia with a passion for technology and cybersecurity. I spend most of my time coding, even during office hours, and love diving into the complexities of cybersecurity.
 
-Here are some ideas to get you started:
+## GitHub Stats
+![My GitHub stats](https://github-readme-stats.vercel.app/api?username=trinoplenmbalengan&show_icons=true&theme=radical)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact Me
+Feel free to reach out to me on [LinkedIn](https://www.linkedin.com/in/trinoplenmbalengan/) or [Twitter](https://twitter.com/trinoplenmbalengan/)!
+
+## Languages and Tools
+- List the languages and tools you're proficient in, e.g., Python, JavaScript, Git, etc.
+
+## Fun Facts
+- Share a couple of interesting facts about yourself, if you'd like!
